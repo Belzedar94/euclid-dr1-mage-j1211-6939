@@ -1,0 +1,125 @@
+{
+  "audit_utc": "2026-12-15T15:27:12Z",
+  "receipt_revision_utc": "2026-12-15T18:05:00Z",
+  "object_name": "MAGE J1211+6939",
+  "working_euclid_label": "Euclid J121114.3+693907",
+  "disambiguation_note": "Distinct from NGC4236dw1 (arXiv:2001.03005, 12 16 14.3 +69 06 25), a separate background object 42.04 arcmin away; the colliding short name NGC 4236-dw1 is retired.",
+  "target_initial_ra_deg": 182.8091,
+  "target_initial_dec_deg": 69.65218,
+  "target_euclid_fitted_ra_deg": 182.809498,
+  "target_euclid_fitted_dec_deg": 69.65202,
+  "target_tile_index": 102161071,
+  "priority_scope": "No prior space-based stellar resolution or direct target TRGB distance measurement found in dated public searches through 2026-12-15 UTC; prior ground-based diffuse detection and NGC 4236 satellite-candidate proposal belong to SMUDGes, GOBLIN, and Hunter et al. ID-MAGE I/II.",
+  "prior_ground_unresolved_diffuse_listings_disclosed": [
+    {
+      "catalog": "ID-MAGE I (Hunter et al., arXiv:2504.00253; erratum 10.3847/1538-4357/ae3085, Table 3)",
+      "id": "MAGE J1211+6939 (MAGE1211+6939)",
+      "properties": "12 11 14.14 +69 39 08.28 (1.243'' from Euclid fit, 0.49'' from SMDG); presumed host NGC 4236 (placed in SMC mass bin in ID-MAGE Table 1, vs LMC analogue in Gatto+2026); flag F (full sample), g/r=19.1/18.5, b/a=0.94, r_e=6.5'', n=0.65, mu_0,g=24.5, assumed M_V=-9.4 +/- 0.3; unresolved ground diffuse candidate, no measured target distance"
+    },
+    {
+      "catalog": "ID-MAGE II (Hunter et al., arXiv:2603.18973v3, Table 7 & Table 1)",
+      "id": "MAGE J1211+6939",
+      "properties": "182.8089 +69.6523 (1.256'' from Euclid fit), category E (extended), GBT HI nondetection (5-sigma limit 0.096 Jy km/s, blank velocity; 4.31 Mpc in row is host distance; warns of strong Galactic HI confusion near zero heliocentric velocity); Table 1 lists 0 confirmed, 1 high-likelihood, and 7 extended candidates at NGC 4236; no measured target distance"
+    },
+    {
+      "catalog": "SMUDGes V (Zaritsky+2023, J/ApJS/267/27)",
+      "id": "SMDG 1211142+693908",
+      "properties": "Re=6.09'', b/a=0.94, n=0.66, g=19.18, r=18.58, z=18.26, cz=none; unresolved diffuse smudge, 0 resolved stars, no distance"
+    },
+    {
+      "catalog": "Lambert+2024 (SMUDGes VI, J/AJ/167/61)",
+      "id": "SMDG1211142+693908",
+      "properties": "Class=2, g-r=0.60, re=6.09''; unresolved diffuse classification, no distance"
+    },
+    {
+      "catalog": "Yang+2025 YOLO-DG (J/A+A/696/A130) & NOIRLab LS DR9 photo_z_9p1",
+      "id": "D121114.21+693907.92 (ls_id=9907741316877305)",
+      "properties": "LS DR9 release=9011 brickid=641464 objid=3065 (REX, shape_r=7.381''); photo-z z_ph=0.035108 (D_L=154.4 Mpc at flat H0=70, Om=0.3; no per-object e_zph in Yang+2025); NOIRLab ls_dr9.photo_z_9p1 gives median 0.035108, SD 0.044129, 68% [0.00938, 0.09065], z_spec=-99; nearby objid=3071 has photo_z median 0.976"
+    },
+    {
+      "catalog": "GOBLIN / UNIONS (Heesters+2025, J/A+A/699/A232)",
+      "id": "GOBLIN J1211143+693908",
+      "properties": "plabel=1.000, Rer=5.10'', rmag=18.81, gmag=19.38, b/ar=0.95, Train=1 (source=SMUDGES reuse); unresolved ground smudge, 0 resolved stars, no distance"
+    },
+    {
+      "catalog": "REGALADE 2026 (Tranin+2026, J/A+A/706/A284, record 38898180)",
+      "id": "DESI J121114.20+693907.9",
+      "properties": "Photometric Dist=924.932 +/- 175.391 Mpc (e_DistInput=175.391 Mpc), z=0.191809 +/- 0.036372, Ndist=1, e_Dist blank, fRel=1 (lower-reliability catalog flag; source code 10 = LS DR9 Zou+ photo-z)"
+    },
+    {
+      "catalog": "LS DR8 North Photo-z (Duncan 2022, VII/292/north, row 289)",
+      "id": "LS DR8 North counterpart",
+      "properties": "Unresolved ground photo-z = 0.054 +/- 0.042 (fclean=0, fqual=0); 0 resolved stars, no spectroscopic or TRGB distance"
+    }
+  ],
+  "prior_database_counterparts_without_distance_or_resolution": {
+    "simbad_1p5am": {
+      "n_hits": 1,
+      "n_redshift_or_resolved_hits": 0,
+      "entries": [
+        {
+          "main_id": "SMDG J1211142+693908",
+          "otype": "LSB",
+          "ra_deg": 182.8091,
+          "dec_deg": 69.65218,
+          "sep_from_fitted_arcsec": 0.762,
+          "rvz_redshift": null,
+          "bibcodes": [
+            "2023ApJS..267...27Z",
+            "2024AJ....167...61L"
+          ]
+        }
+      ]
+    },
+    "ned_objectlookup_and_1p2am": {
+      "n_crossid_hits": 1,
+      "n_cone_72as_total_rows": 15,
+      "n_cone_72as_typed_g": 1,
+      "n_cone_72as_untyped": 14,
+      "n_redshift_or_resolved_hits": 0,
+      "primary_crossid": {
+        "preferred_name": "WISEA J121113.87+693908.8",
+        "cross_id": "SMDG J1211142+693908",
+        "otype": "G",
+        "ra_deg": 182.80783,
+        "dec_deg": 69.65247,
+        "sep_from_fitted_arcsec": 2.635,
+        "redshift": null
+      }
+    }
+  },
+  "zero_hit_checks": {
+    "mast_hst_jwst_1am": {
+      "n_total_caom_records": 18,
+      "n_hst_jwst_obs": 0
+    },
+    "zenodo_rest_api": {
+      "n_hits": 0
+    },
+    "datacite_api": {
+      "n_hits": 0
+    },
+    "arxiv_api_exact": {
+      "n_direct_resolution_or_trgb_hits": 0,
+      "prior_ground_candidate_papers_disclosed": [
+        "arXiv:2504.00253 (ID-MAGE I)",
+        "arXiv:2603.18973v3 (ID-MAGE II)"
+      ]
+    },
+    "flagship_dec2026_papers_full_tex": {
+      "Gatto_2026_arXiv_2611_16025_Euclid_DR1_15_dwarfs": "0 hits for MAGE J1211+6939 (nearest: Euclid LVDw DR1 11 / LEDA 166124 at 44.12' PA 169.89 deg due south, 38.81' from NGC 4236, d=4.742_{-0.065}^{+0.088} Mpc, M_V=-11.30, 'its association with NGC 4236 is less secure' ~290 kpc behind; Euclid LVDw DR1 10 / MAGE1223+6908 at 69.52' PA 115.02 deg, 38.86' from NGC 4236, d=4.49_{-0.32}^{+0.34} Mpc, M_V=-8.82, 'a candidate satellite of this galaxy'; sole '1211' occurrence in TeX is Geneva CH-1211 affiliation)",
+      "arXiv_2612_17248_M81_halo_Euclid_DR1": "0 hits for MAGE J1211+6939",
+      "arXiv_2612_17300_LS_DR11_UFDs": "0 hits",
+      "LVDB_Pace_2024_2026_and_UNGC_ELVES": "0 hits at target position (nearest LVDB row is host NGC 4236 at 30.828' SE; LVDB lists Euclid LVDw DR1 10 and 11 with blank systemic velocities)"
+    },
+    "macrogrants_skydex_prs_through_1758": {
+      "max_pr_checked": 1758,
+      "n_hits": 0,
+      "hits": []
+    },
+    "first_light_news": {
+      "status": 200,
+      "hits_4236_1211_smdg_goblin_mage": 0
+    }
+  }
+}

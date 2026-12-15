@@ -1,0 +1,5 @@
+# Large 73 MB MER control catalog is archived in full on Zenodo (DOI: 10.5281/zenodo.25252464)
+raw_data/mer_50_controls_catalog.csv
+_zenodo_draft.json
+__pycache__/
+*.pyc

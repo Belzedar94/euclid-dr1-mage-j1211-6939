@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this discovery dossier or offline verification bundle, please cite it as below."
+title: "MAGE J1211+6939 (Euclid J121114.3+693907): ESA Euclid DR1 Space-Based Stellar Resolution and Structural Measurement of a Candidate NGC 4236 Satellite"
+version: "1.0.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.25252464"
+url: "https://github.com/Belzedar94/euclid-dr1-mage-j1211-6939"
+authors:
+  - family-names: "Jimenez Alba"
+    given-names: "David"
+    orcid: "https://orcid.org/0009-0007-2264-3540"
+keywords:
+  - "Euclid DR1"
+  - "dwarf galaxy"
+  - "Local Volume"
+  - "NGC 4236"
+  - "MAGE J1211+6939"
+  - "resolved stellar populations"
+  - "low surface brightness galaxies"
+license: "MIT"
